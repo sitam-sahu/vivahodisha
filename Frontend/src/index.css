@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base ---------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0f0f0f;
+  color: white;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* ---------- Scrollbar ---------- */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #800020;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a00028;
+}
+
+/* ---------- Selection ---------- */
+
+::selection {
+  background: #800020;
+  color: white;
+}
+
+/* ---------- Floating Animation ---------- */
+
+@keyframes float {
+
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+/* ---------- Gold Glow ---------- */
+
+.gold-glow {
+  box-shadow:
+    0 0 20px rgba(230,190,138,.35),
+    0 0 60px rgba(230,190,138,.15);
+}
+
+/* ---------- Glass ---------- */
+
+.glass {
+
+  background: rgba(255,255,255,.08);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255,255,255,.15);
+
+}
+
+/* ---------- Gradient Text ---------- */
+
+.gradient-text {
+
+  background: linear-gradient(
+    90deg,
+    #800020,
+    #E6BE8A
+  );
+
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+
+}
+
+/* ---------- Luxury Divider ---------- */
+
+.luxury-divider {
+
+  width: 120px;
+
+  height: 2px;
+
+  margin: auto;
+
+  background: linear-gradient(
+      to right,
+      transparent,
+      #E6BE8A,
+      transparent
+  );
+
+}
